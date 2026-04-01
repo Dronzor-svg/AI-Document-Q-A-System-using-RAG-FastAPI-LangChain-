@@ -28,11 +28,11 @@ Make sure you have the following installed:
 
 ### Installation Steps
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/anarojoecheburua/RAG-with-Lanchain-and-FastAPI.git
-   cd rag-system
-   ```
+1. 📥 **Clone Repository**:
+```bash
+git clone https://github.com/Dronzor-svg/AI-Document-Q-A-System-using-RAG-FastAPI-LangChain-.git
+cd AI-Document-Q-A-System-using-RAG-FastAPI-LangChain-
+```
 
 2. **Set up a virtual environment**:
    ```bash
